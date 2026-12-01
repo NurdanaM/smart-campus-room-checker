@@ -40,7 +40,7 @@ export const MESSAGES = {
   reversed: 'Start time must be before end time.',
   tooLate: 'End time must be no later than 24:00.',
   past: (nowLabel) => `Start time must be after the current time (${nowLabel}).`,
-  tooLong: 'Duration must not exceed 120 minutes.',
+  tooLong: 'Booking is too long. The maximum duration is 120 minutes (2 hours). Please choose an earlier end time.',
   blocked: (name) => `${name} is currently blocked.`,
   overlap: 'The requested time overlaps with an existing booking.',
   noRoomSelected: 'No room selected',

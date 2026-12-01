@@ -59,7 +59,7 @@ describe('checkAvailability', () => {
   it('AC2: rejects a 121-minute duration', () => {
     expect(checkAvailability(request({ start: 720, end: 841 }))).toEqual({
       available: false,
-      message: 'Unavailable — Duration must not exceed 120 minutes.',
+      message: 'Unavailable — Booking is too long. The maximum duration is 120 minutes (2 hours). Please choose an earlier end time.',
       type: 'error',
     })
   })
